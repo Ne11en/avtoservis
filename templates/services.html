@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}Услуги - АвтоМастер{% endblock %}
+
+{% block content %}
+<section class="services">
+    <div class="container">
+        <h1>Наши услуги</h1>
+        <p class="section-subtitle">Полный спектр услуг по техническому обслуживанию и ремонту автомобилей</p>
+        
+        <div class="services-grid">
+            {% for service in services %}
+            <div class="service-card-large">
+                <h3>{{ service.name }}</h3>
+                <p>{{ service.description }}</p>
+                <div class="service-details">
+                    <div class="service-price">{{ service.price }}</div>
+                    <div class="service-duration">⏱️ {{ service.duration }}</div>
+                </div>
+                <a href="{{ url_for('booking') }}?service={{ service.id }}" class="btn-book">Записаться</a>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endblock %}

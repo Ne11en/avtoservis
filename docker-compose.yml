@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  avtomaster-app:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - avtomaster-data:/data
+    environment:
+      - FLASK_ENV=production
+    restart: unless-stopped
+
+volumes:
+  avtomaster-data:

@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-content">
+        <h1>Профессиональный автосервис "АвтоМастер"</h1>
+        <p>Качественное обслуживание вашего автомобиля с гарантией</p>
+        <a href="{{ url_for('booking') }}" class="cta-button">Записаться онлайн</a>
+    </div>
+</section>
+
+<section class="features">
+    <div class="container">
+        <h2>Почему выбирают нас?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>🛠️ Опытные мастера</h3>
+                <p>Специалисты с опытом работы от 5 лет</p>
+            </div>
+            <div class="feature-card">
+                <h3>⚡ Быстрое обслуживание</h3>
+                <p>Большинство работ выполняем в день обращения</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔧 Оригинальные запчасти</h3>
+                <p>Работаем только с проверенными поставщиками</p>
+            </div>
+            <div class="feature-card">
+                <h3>💯 Гарантия качества</h3>
+                <p>Предоставляем гарантию на все виды работ</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="services-preview">
+    <div class="container">
+        <h2>Популярные услуги</h2>
+        <div class="services-grid">
+            {% for service in services %}
+            <div class="service-card">
+                <h3>{{ service.name }}</h3>
+                <p>{{ service.description }}</p>
+                <div class="service-price">{{ service.price }}</div>
+                <div class="service-duration">⏱️ {{ service.duration }}</div>
+            </div>
+            {% endfor %}
+        </div>
+        <div class="text-center">
+            <a href="{{ url_for('services') }}" class="btn-secondary">Все услуги</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

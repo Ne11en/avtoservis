@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}Контакты - АвтоМастер{% endblock %}
+
+{% block content %}
+<section class="contacts">
+    <div class="container">
+        <h1>Наши контакты</h1>
+        
+        <div class="contacts-grid">
+            <div class="contact-info">
+                <h2>🚗 АвтоМастер</h2>
+                
+                <div class="contact-item">
+                    <h3>📞 Телефоны</h3>
+                    <p>+7 (495) 123-45-67</p>
+                    <p>+7 (495) 123-45-68</p>
+                </div>
+                
+                <div class="contact-item">
+                    <h3>📧 Email</h3>
+                    <p>info@avtomaster.ru</p>
+                    <p>booking@avtomaster.ru</p>
+                </div>
+                
+                <div class="contact-item">
+                    <h3>📍 Адрес</h3>
+                    <p>г. Москва, ул. Автомобильная, д. 15</p>
+                    <p>🚇 Станция метро "Автозаводская"</p>
+                </div>
+                
+                <div class="contact-item">
+                    <h3>🕒 Часы работы</h3>
+                    <p><strong>Понедельник - Пятница:</strong> 9:00 - 20:00</p>
+                    <p><strong>Суббота - Воскресенье:</strong> 10:00 - 18:00</p>
+                </div>
+            </div>
+            
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <h3>🗺️ Мы находимся здесь</h3>
+                    <p>Карта будет отображаться здесь</p>
+                    <div class="map-image">
+                        <!-- Здесь может быть embedded карта -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
